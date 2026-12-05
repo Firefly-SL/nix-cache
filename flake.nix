@@ -107,7 +107,6 @@
               scriptingSupport = false;
             })
             plezy
-            affine
             mpv
             flameshot
             hyprpicker
