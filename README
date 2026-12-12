@@ -1,3 +1,5 @@
+[temporarily offline]
+
 Basically using Github Ci/CD to build and cache for nix (in cachix).
 
 This is a very legendary idea i got from mio-19's repo, who does the same stuff but in whole different level.
